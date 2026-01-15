@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovaciones Cerati | Muebles Industriales en Tehuacán</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&family=Playfair+Display:wght@400;700;800;900&family=Cormorant+Garamond:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c1810;
+            --secondary: #c19a6b;
+            --accent: #8b7355;
+            --light: #f8f5f0;
+            --dark: #1a1009;
+            --wood: #d4b996;
+            --leather: #a67c52;
+            --metal: #7d7d7d;
+            --industrial: #3a3a3a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: var(--light);
+            color: var(--primary);
+            overflow-x: hidden;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        .sans-serif {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Preloader elegante */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--light);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.8s ease;
+        }
+
+        .preloader-content {
+            text-align: center;
+        }
+
+        .loader-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            color: var(--secondary);
+            letter-spacing: 3px;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .loader-logo span {
+            color: var(--leather);
+        }
+
+        .loader-subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .loader-tools {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 80px;
+            margin-bottom: 2rem;
+        }
+
+        .tool-icon {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin: 0 1rem;
+            animation: tool-float 2.5s ease-in-out infinite;
+        }
+
+        .tool-icon:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .tool-icon:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        @keyframes tool-float {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-10px) rotate(5deg); }
+        }
+
+        /* Header elegante */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(248, 245, 240, 0.97);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(193, 154, 107, 0.1);
+        }
+
+        header.scrolled {
+            padding: 1rem 5%;
+            box-shadow: 0 5px 20px rgba(44, 24, 16, 0.1);
+        }
+
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .logo-main {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        .logo-main span {
+            color: var(--secondary);
+        }
+
+        .logo-tagline {
+            font-size: 0.8rem;
+            color: var(--accent);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 0.3rem;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-links a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .nav-links a::before {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(90deg, var(--secondary), transparent);
+            transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .nav-links a:hover::before {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(193, 154, 107, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            border: 1px solid rgba(193, 154, 107, 0.2);
+        }
+
+        .contact-icon:hover {
+            background: var(--secondary);
+            color: var(--light);
+            transform: translateY(-5px);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary);
+            font-size: 1.8rem;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Hero Section - Impactante */
+        .hero {
+            height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(rgba(44, 24, 16, 0.2), rgba(44, 24, 16, 0.4)), 
+                        /* IMAGEN 1: HERO - Cambia esta URL por tu imagen principal */
+                        url('https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+            color: var(--light);
+        }
+
+        .hero-content {
+            width: 100%;
+            padding: 0 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: 5.5rem;
+            line-height: 1;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            position: relative;
+            color: var(--light);
+        }
+
+        .hero-title span {
+            color: var(--secondary);
+            display: block;
+            font-style: italic;
+        }
+
+        .hero-subtitle {
+            font-size: 1.8rem;
+            color: var(--wood);
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin-bottom: 3rem;
+            color: rgba(248, 245, 240, 0.9);
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 2.8rem;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 0;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 1rem;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--primary);
+            box-shadow: 0 10px 30px rgba(193, 154, 107, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--secondary);
+            color: var(--secondary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(193, 154, 107, 0.4);
+        }
+
+        .btn-outline:hover {
+            background: var(--secondary);
+            color: var(--primary);
+            transform: translateY(-8px);
+        }
+
+        .hero-scroll {
+            position: absolute;
+            bottom: 3rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            z-index: 2;
+        }
+
+        .scroll-text {
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--wood);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .scroll-icon {
+            width: 20px;
+            height: 35px;
+            border: 2px solid var(--wood);
+            border-radius: 15px;
+            position: relative;
+        }
+
+        .scroll-icon::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            height: 10px;
+            background-color: var(--wood);
+            border-radius: 2px;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: scrollDown 2s infinite;
+        }
+
+        @keyframes scrollDown {
+            0% { transform: translate(-50%, 0); opacity: 1; }
+            100% { transform: translate(-50%, 10px); opacity: 0; }
+        }
+
+        /* Sección de Nosotros */
+        .about {
+            padding: 8rem 5%;
+            background: var(--light);
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 6rem;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 4rem;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .section-title span {
+            color: var(--secondary);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 120px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--secondary), transparent);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .about-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            color: var(--primary);
+        }
+
+        .about-content h2 span {
+            color: var(--secondary);
+        }
+
+        .about-content p {
+            font-size: 1.2rem;
+            color: var(--accent);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            margin-top: 3rem;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature i {
+            color: var(--secondary);
+            margin-right: 1.5rem;
+            font-size: 1.5rem;
+            width: 30px;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 0;
+            box-shadow: 0 30px 60px rgba(44, 24, 16, 0.1);
+        }
+
+        .image-border {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border: 3px solid var(--secondary);
+            top: -20px;
+            right: -20px;
+            z-index: -1;
+        }
+
+        /* Sección de Productos */
+        .products {
+            padding: 8rem 5%;
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            color: var(--light);
+            position: relative;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: rgba(248, 245, 240, 0.05);
+            border-radius: 0;
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 500px;
+            border: 1px solid rgba(193, 154, 107, 0.1);
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+            border-color: rgba(193, 154, 107, 0.3);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .product-image {
+            height: 60%;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .product-content {
+            padding: 2.5rem;
+            height: 40%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+
+        .product-content p {
+            color: var(--wood);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            color: var(--light);
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Galería */
+        .gallery {
+            padding: 8rem 5%;
+            background: var(--light);
+            position: relative;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(44, 24, 16, 0.7) 0%, transparent 50%, rgba(44, 24, 16, 0.8) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 2rem;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--secondary);
+        }
+
+        .gallery-overlay p {
+            color: var(--wood);
+            font-size: 0.9rem;
+        }
+
+        /* Proceso de Fabricación */
+        .process {
+            padding: 8rem 5%;
+            background: linear-gradient(135deg, var(--wood) 0%, var(--light) 100%);
+            position: relative;
+        }
+
+        .process-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .step {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            background: var(--light);
+            border-radius: 0;
+            transition: all 0.5s ease;
+            border: 1px solid rgba(193, 154, 107, 0.2);
+            position: relative;
+        }
+
+        .step:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(44, 24, 16, 0.1);
+        }
+
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+            background: var(--secondary);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .step-icon {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            height: 70px;
+        }
+
+        .step h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .step p {
+            color: var(--accent);
+            font-size: 1.1rem;
+        }
+
+        /* Contacto */
+        .contact {
+            padding: 8rem 5%;
+            background: var(--light);
+            position: relative;
+        }
+
+        .contact-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .contact-info h2 span {
+            color: var(--secondary);
+        }
+
+        .contact-info p {
+            font-size: 1.2rem;
+            color: var(--accent);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .contact-details {
+            margin-top: 3rem;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: rgba(193, 154, 107, 0.05);
+            border-left: 4px solid var(--secondary);
+        }
+
+        .contact-detail i {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            margin-right: 1.5rem;
+            margin-top: 0.3rem;
+        }
+
+        .contact-detail-text h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .contact-detail-text p {
+            margin-bottom: 0;
+            color: var(--accent);
+        }
+
+        .contact-hours {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: rgba(193, 154, 107, 0.05);
+            border-left: 4px solid var(--accent);
+        }
+
+        .contact-hours h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .contact-form {
+            background: var(--light);
+            padding: 3.5rem;
+            border: 1px solid rgba(193, 154, 107, 0.2);
+            box-shadow: 0 20px 40px rgba(44, 24, 16, 0.05);
+            position: relative;
+        }
+
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--secondary), var(--accent));
+        }
+
+        .contact-form h3 {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: var(--primary);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(248, 245, 240, 0.8);
+            border: 1px solid rgba(193, 154, 107, 0.3);
+            color: var(--primary);
+            font-size: 1rem;
+            font-family: 'Cormorant Garamond', serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary);
+            box-shadow: 0 0 10px rgba(193, 154, 107, 0.2);
+        }
+
+        .submit-btn {
+            background: var(--secondary);
+            color: var(--primary);
+            border: none;
+            padding: 1.3rem 3rem;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            justify-content: center;
+            width: 100%;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .submit-btn:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(193, 154, 107, 0.3);
+        }
+
+        /* Mapa */
+        .map {
+            padding: 0 5% 8rem;
+            background: var(--light);
+        }
+
+        .map-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            height: 500px;
+            border: 1px solid rgba(193, 154, 107, 0.2);
+            box-shadow: 0 20px 40px rgba(44, 24, 16, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--wood) 0%, var(--light) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--primary);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .map-placeholder i {
+            font-size: 4rem;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .map-placeholder h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .map-placeholder p {
+            font-size: 1.2rem;
+            color: var(--accent);
+            max-width: 600px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            padding: 6rem 5% 3rem;
+            color: var(--light);
+            position: relative;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 5rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            color: var(--light);
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+        }
+
+        .footer-about p {
+            color: rgba(248, 245, 240, 0.7);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 0;
+            background: rgba(248, 245, 240, 0.05);
+            color: var(--light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            border: 1px solid rgba(193, 154, 107, 0.1);
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .footer-links h3 {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+            color: var(--light);
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .footer-links h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--secondary);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: rgba(248, 245, 240, 0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 3rem;
+            border-top: 1px solid rgba(248, 245, 240, 0.1);
+            color: rgba(248, 245, 240, 0.5);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .copyright a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 3rem;
+            right: 3rem;
+            width: 65px;
+            height: 65px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            z-index: 999;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+            animation: pulse-whatsapp 2s infinite;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.5);
+        }
+
+        @keyframes pulse-whatsapp {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .hero-title {
+                font-size: 4.5rem;
+            }
+            
+            .about-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+                gap: 4rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 3.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.6rem;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background: var(--light);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: right 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+                z-index: 1001;
+                padding: 2rem;
+                box-shadow: -5px 0 20px rgba(44, 24, 16, 0.1);
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .menu-btn {
+                display: block;
+            }
+            
+            .header-cta {
+                display: none;
+            }
+            
+            .section-title {
+                font-size: 3.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .products-grid,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .contact-form {
+                padding: 2.5rem 2rem;
+            }
+            
+            .whatsapp-float {
+                bottom: 2rem;
+                right: 2rem;
+                width: 60px;
+                height: 60px;
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .loader-logo {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loader-tools">
+                <i class="fas fa-hammer tool-icon"></i>
+                <i class="fas fa-tools tool-icon"></i>
+                <i class="fas fa-ruler-combined tool-icon"></i>
+            </div>
+            <div class="loader-logo">Innovaciones <span>Cerati</span></div>
+            <div class="loader-subtitle">FÁBRICA DE MUEBLES</div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/522381313042?text=Hola%20Innovaciones%20Cerati,%20me%20interesa%20solicitar%20información%20sobre%20sus%20muebles" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="logo-container">
+            <a href="#" class="logo-main">Innovaciones <span>Cerati</span></a>
+            <div class="logo-tagline">FÁBRICA DE MUEBLES</div>
+        </div>
+        
+        <button class="menu-btn" id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">INICIO</a></li>
+            <li><a href="#about">NOSOTROS</a></li>
+            <li><a href="#products">PRODUCTOS</a></li>
+            <li><a href="#gallery">GALERÍA</a></li>
+            <li><a href="#process">PROCESO</a></li>
+            <li><a href="#contact">CONTACTO</a></li>
+        </ul>
+        
+        <div class="header-cta">
+            <a href="tel:2381313042" class="contact-icon">
+                <i class="fas fa-phone"></i>
+            </a>
+            <a href="#contact" class="btn btn-primary" style="padding: 0.8rem 1.8rem; font-size: 0.9rem;">COTIZAR</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Muebles <span>Industriales Únicos</span></h1>
+            <h2 class="hero-subtitle">Diseño Industrial, Metal y Madera en Perfecta Armonía</h2>
+            <p class="hero-description">En Innovaciones Cerati especializamos en muebles industriales de alta calidad. Combinamos metal, madera recuperada y diseño moderno para crear piezas únicas que transforman espacios. Cada mueble cuenta una historia de artesanía y durabilidad.</p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-phone-alt"></i> SOLICITAR COTIZACIÓN
+                </a>
+                <a href="#gallery" class="btn btn-outline">
+                    <i class="fas fa-images"></i> VER PROYECTOS INDUSTRIALES
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span class="scroll-text">DESCUBRE MÁS</span>
+            <div class="scroll-icon"></div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <h2 class="section-title">Estilo <span>Industrial</span></h2>
+            <p class="section-subtitle">Fusionamos lo rústico con lo contemporáneo en cada creación</p>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-content">
+                <h2>Innovaciones <span>Cerati</span></h2>
+                <p>Especialistas en muebles de estilo industrial en Tehuacán. Transformamos materiales como metal, madera recuperada y elementos industriales en piezas funcionales y estéticas que destacan por su carácter único.</p>
+                <p>Nuestro taller combina técnicas tradicionales de carpintería con soldadura y metalurgia moderna, creando muebles que no solo son bellos, sino también extremadamente duraderos y funcionales.</p>
+                
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Metal y Madera</h4>
+                            <p>Combinamos estructuras metálicas con maderas recuperadas</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Diseño Personalizado</h4>
+                            <p>Creamos muebles industriales adaptados a espacios específicos</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Materiales Auténticos</h4>
+                            <p>Utilizamos materiales genuinos con historia y carácter</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image">
+                <div class="image-border"></div>
+                <!-- IMAGEN 2: NOSOTROS - Cambia esta URL por tu imagen de taller industrial -->
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2058&q=80" alt="Taller industrial de muebles">
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <h2 class="section-title">Línea <span>Industrial</span></h2>
+            <p class="section-subtitle">Muebles que destacan por su carácter único y durabilidad</p>
+        </div>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- IMAGEN 3: PRODUCTO 1 - Cambia esta URL por tu imagen de mueble industrial 1 -->
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Mesa industrial de comedor">
+                </div>
+                <div class="product-content">
+                    <h3>Mesas Industriales</h3>
+                    <p>Mesas de comedor y centro con estructura metálica y tablas de madera maciza recuperada.</p>
+                    <div class="product-price">Desde $12,500 MXN</div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- IMAGEN 4: PRODUCTO 2 - Cambia esta URL por tu imagen de mueble industrial 2 -->
+                    <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Estantería industrial">
+                </div>
+                <div class="product-content">
+                    <h3>Estanterías Industriales</h3>
+                    <p>Estantes y libreros con estructura de metal y madera, perfectos para almacenaje estético.</p>
+                    <div class="product-price">Desde $8,900 MXN</div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- IMAGEN 5: PRODUCTO 3 - Cambia esta URL por tu imagen de mueble industrial 3 -->
+                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80" alt="Escritorio industrial">
+                </div>
+                <div class="product-content">
+                    <h3>Escritorios Industriales</h3>
+                    <p>Muebles de oficina con estructura metálica y amplias superficies de trabajo en madera.</p>
+                    <div class="product-price">Desde $15,800 MXN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <h2 class="section-title">Proyectos <span>Industriales</span></h2>
+            <p class="section-subtitle">Una muestra de nuestro trabajo en estilo industrial</p>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <!-- IMAGEN 6: GALERÍA 1 - Cambia esta URL por tu imagen de proyecto industrial 1 -->
+                <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Barra industrial para cocina">
+                <div class="gallery-overlay">
+                    <h3>Barra Industrial</h3>
+                    <p>Estructura metálica con encimera de madera recuperada</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <!-- IMAGEN 7: GALERÍA 2 - Cambia esta URL por tu imagen de proyecto industrial 2 -->
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Comedor industrial">
+                <div class="gallery-overlay">
+                    <h3>Comedor Industrial</h3>
+                    <p>Mesa con patas metálicas y tablón de madera de gran formato</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <!-- IMAGEN 8: GALERÍA 3 - Cambia esta URL por tu imagen de proyecto industrial 3 -->
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2058&q=80" alt="Biblioteca industrial">
+                <div class="gallery-overlay">
+                    <h3>Biblioteca Industrial</h3>
+                    <p>Estructura metálica con estantes de madera reciclada</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <!-- IMAGEN 9: GALERÍA 4 - Cambia esta URL por tu imagen de proyecto industrial 4 -->
+                <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Cama industrial">
+                <div class="gallery-overlay">
+                    <h3>Cama Industrial</h3>
+                    <p>Estructura metálica con cabecero de madera y metal</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <!-- IMAGEN 10: GALERÍA 5 - Cambia esta URL por tu imagen de proyecto industrial 5 -->
+                <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80" alt="Oficina industrial">
+                <div class="gallery-overlay">
+                    <h3>Oficina Industrial</h3>
+                    <p>Muebles de oficina con estilo loft industrial</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <!-- IMAGEN 11: GALERÍA 6 - Cambia esta URL por tu imagen de proyecto industrial 6 -->
+                <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80" alt="Isla de cocina industrial">
+                <div class="gallery-overlay">
+                    <h3>Isla de Cocina</h3>
+                    <p>Estructura metálica con almacenaje y encimera de madera</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section class="process" id="process">
+        <div class="section-header">
+            <h2 class="section-title">Proceso <span>Industrial</span></h2>
+            <p class="section-subtitle">Así transformamos materiales industriales en muebles únicos</p>
+        </div>
+        
+        <div class="process-container">
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Diseño Industrial</h3>
+                    <p>Creamos diseños que fusionan funcionalidad y estética industrial.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Selección de Materiales</h3>
+                    <p>Elegimos metales y maderas recuperadas con carácter industrial.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Fabricación Metálica</h3>
+                    <p>Corte, soldadura y tratamiento de estructuras metálicas.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Trabajo en Madera</h3>
+                    <p>Tratamiento y ensamble de maderas recuperadas y macizas.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Acabados Industriales</h3>
+                    <p>Pátinas, oxidados y tratamientos que realzan el carácter industrial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <h2 class="section-title">Contácta<span>nos</span></h2>
+            <p class="section-subtitle">Diseñamos y fabricamos muebles industriales a tu medida</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Visítanos en <span>Tehuacán</span></h2>
+                <p>Ven a nuestro taller en San Nicolás Tetitzintla para ver nuestro trabajo de primera mano. Te mostraremos ejemplos de muebles industriales y discutiremos cómo podemos crear piezas únicas para tu espacio.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="contact-detail-text">
+                            <h4>Dirección</h4>
+                            <p>Colonia, Callejón de la mora #1811<br>San Nicolás Tetitzintla, 75710<br>Tehuacán, Puebla</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-detail-text">
+                            <h4>Teléfono</h4>
+                            <p><strong>238 131 3042</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-detail-text">
+                            <h4>Correo Electrónico</h4>
+                            <p>info@innovacionescerati.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-hours">
+                    <h4>Horario de Atención</h4>
+                    <p><strong>Lunes a Domingo:</strong> 9:00 AM - 9:00 PM</p>
+                    <p><em>Visitas con cita previa recomendadas</em></p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Solicitar Cotización</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product">Producto de interés</label>
+                        <select id="product" required>
+                            <option value="">Seleccionar producto</option>
+                            <option value="mesas">Mesas Industriales</option>
+                            <option value="estanterias">Estanterías Industriales</option>
+                            <option value="escritorios">Escritorios Industriales</option>
+                            <option value="camas">Camas Industriales</option>
+                            <option value="oficina">Muebles de Oficina Industrial</option>
+                            <option value="personalizado">Diseño Industrial Personalizado</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Descripción de tu proyecto</label>
+                        <textarea id="message" placeholder="Describe lo que necesitas, medidas, estilo industrial preferido, etc..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> ENVIAR SOLICITUD
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <section class="map">
+        <div class="map-container">
+            <div class="map-placeholder">
+                <i class="fas fa-map-marked-alt"></i>
+                <h3>Ubicados en Tehuacán, Puebla</h3>
+                <p>Colonia, Callejón de la mora #1811, San Nicolás Tetitzintla, 75710 Tehuacán, Pue.</p>
+                <p style="margin-top: 1rem;"><strong>¡Visítanos en nuestro taller industrial!</strong></p>
+                <a href="https://maps.google.com/?q=Colonia+Callejón+de+la+mora+1811+San+Nicolás+Tetitzintla+Tehuacán+Puebla" target="_blank" class="btn btn-primary" style="margin-top: 1.5rem; width: auto;">
+                    <i class="fas fa-directions"></i> VER EN GOOGLE MAPS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">Innovaciones <span>Cerati</span></div>
+                <p>Especialistas en muebles de estilo industrial en Tehuacán, Puebla. Fusionamos metal, madera recuperada y diseño moderno para crear piezas únicas con carácter industrial.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/522381313042" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Productos Industriales</h3>
+                <ul>
+                    <li><a href="#products">Mesas Industriales</a></li>
+                    <li><a href="#products">Estanterías Industriales</a></li>
+                    <li><a href="#products">Escritorios Industriales</a></li>
+                    <li><a href="#products">Camas Industriales</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="#process">Diseño Industrial</a></li>
+                    <li><a href="#process">Fabricación a Medida</a></li>
+                    <li><a href="#process">Asesoría en Estilo Industrial</a></li>
+                    <li><a href="#process">Instalación Profesional</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Contacto</h3>
+                <ul>
+                    <li><a href="tel:2381313042">238 131 3042</a></li>
+                    <li><a href="mailto:info@innovacionescerati.com">info@innovacionescerati.com</a></li>
+                    <li><a href="#contact">Solicitar Cotización</a></li>
+                    <li><a href="#map">Visitar Taller</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 Innovaciones Cerati. Fábrica de Muebles Industriales en Tehuacán, Puebla. Todos los derechos reservados.</p>
+            <p style="margin-top: 0.5rem;">Colonia, Callejón de la mora #1811, San Nicolás Tetitzintla, 75710 Tehuacán, Pue. | <a href="tel:2381313042">Tel: 238 131 3042</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Preloader
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 800);
+            }, 2000);
+        });
+
+        // Menú móvil
+        const menuBtn = document.getElementById('menuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Efecto de header al hacer scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if(window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Formulario de contacto
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Obtener valores del formulario
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const product = document.getElementById('product').value;
+            const message = document.getElementById('message').value;
+            
+            // Crear mensaje para WhatsApp
+            const productNames = {
+                'mesas': 'Mesas Industriales',
+                'estanterias': 'Estanterías Industriales',
+                'escritorios': 'Escritorios Industriales',
+                'camas': 'Camas Industriales',
+                'oficina': 'Muebles de Oficina Industrial',
+                'personalizado': 'Diseño Industrial Personalizado'
+            };
+            
+            const productName = productNames[product] || product;
+            const whatsappMessage = `SOLICITUD DE COTIZACIÓN - INNOVACIONES CERATI\n\nNombre: ${name}\nEmail: ${email}\nTeléfono: ${phone}\nProducto: ${productName}\n\nDescripción del proyecto:\n${message}`;
+            
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            const whatsappUrl = `https://wa.me/522381313042?text=${encodedMessage}`;
+            
+            // Abrir WhatsApp
+            window.open(whatsappUrl, '_blank');
+            
+            // Efecto visual de confirmación
+            const submitBtn = contactForm.querySelector('.submit-btn');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-check"></i> SOLICITUD ENVIADA A WHATSAPP';
+            submitBtn.style.background = 'var(--accent)';
+            
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.style.background = 'var(--secondary)';
+            }, 3000);
+            
+            // Resetear formulario después de 1 segundo
+            setTimeout(() => {
+                contactForm.reset();
+            }, 1000);
+        });
+        
+        // Galería interactiva
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const imgSrc = this.querySelector('img').src;
+                const title = this.querySelector('h3').textContent;
+                const desc = this.querySelector('p').textContent;
+                
+                // Crear lightbox
+                const lightbox = document.createElement('div');
+                lightbox.style.position = 'fixed';
+                lightbox.style.top = '0';
+                lightbox.style.left = '0';
+                lightbox.style.width = '100%';
+                lightbox.style.height = '100%';
+                lightbox.style.backgroundColor = 'rgba(44, 24, 16, 0.97)';
+                lightbox.style.zIndex = '2000';
+                lightbox.style.display = 'flex';
+                lightbox.style.justifyContent = 'center';
+                lightbox.style.alignItems = 'center';
+                lightbox.style.flexDirection = 'column';
+                lightbox.style.padding = '2rem';
+                
+                // Imagen en lightbox
+                const lightboxImg = document.createElement('img');
+                lightboxImg.src = imgSrc;
+                lightboxImg.style.maxWidth = '90%';
+                lightboxImg.style.maxHeight = '70%';
+                lightboxImg.style.objectFit = 'contain';
+                lightboxImg.style.border = '1px solid var(--secondary)';
+                
+                // Contenido
+                const lightboxContent = document.createElement('div');
+                lightboxContent.style.textAlign = 'center';
+                lightboxContent.style.marginTop = '2rem';
+                lightboxContent.style.color = 'var(--light)';
+                lightboxContent.style.maxWidth = '600px';
+                
+                const lightboxTitle = document.createElement('h3');
+                lightboxTitle.textContent = title;
+                lightboxTitle.style.color = 'var(--secondary)';
+                lightboxTitle.style.fontSize = '2rem';
+                lightboxTitle.style.marginBottom = '1rem';
+                
+                const lightboxDesc = document.createElement('p');
+                lightboxDesc.textContent = desc;
+                lightboxDesc.style.color = 'var(--wood)';
+                lightboxDesc.style.fontSize = '1.2rem';
+                
+                // Botón de cerrar
+                const closeBtn = document.createElement('button');
+                closeBtn.innerHTML = '<i class="fas fa-times"></i>';
+                closeBtn.style.position = 'absolute';
+                closeBtn.style.top = '2rem';
+                closeBtn.style.right = '2rem';
+                closeBtn.style.background = 'none';
+                closeBtn.style.border = 'none';
+                closeBtn.style.color = 'var(--secondary)';
+                closeBtn.style.fontSize = '2.5rem';
+                closeBtn.style.cursor = 'pointer';
+                closeBtn.style.transition = 'transform 0.3s ease';
+                
+                closeBtn.addEventListener('mouseover', () => {
+                    closeBtn.style.transform = 'rotate(90deg)';
+                });
+                
+                closeBtn.addEventListener('mouseout', () => {
+                    closeBtn.style.transform = 'rotate(0deg)';
+                });
+                
+                closeBtn.addEventListener('click', () => {
+                    document.body.removeChild(lightbox);
+                });
+                
+                // Cerrar al hacer clic fuera de la imagen
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) {
+                        document.body.removeChild(lightbox);
+                    }
+                });
+                
+                // Agregar elementos al lightbox
+                lightboxContent.appendChild(lightboxTitle);
+                lightboxContent.appendChild(lightboxDesc);
+                
+                lightbox.appendChild(closeBtn);
+                lightbox.appendChild(lightboxImg);
+                lightbox.appendChild(lightboxContent);
+                
+                // Agregar lightbox al body
+                document.body.appendChild(lightbox);
+            });
+        });
+        
+        // Efecto de aparición al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Aplicar animación a elementos
+        document.querySelectorAll('.product-card, .gallery-item, .step, .feature').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(el);
+        });
+        
+        // Efecto parallax suave en hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if(hero) {
+                hero.style.backgroundPositionY = `${scrolled * 0.5}px`;
+            }
+        });
+        
+        // Botón de WhatsApp con mensaje personalizado
+        const whatsappBtn = document.querySelector('.whatsapp-float');
+        if (whatsappBtn) {
+            // Mensaje predeterminado para WhatsApp
+            const defaultMessage = "Hola Innovaciones Cerati, me interesa solicitar información sobre sus muebles industriales";
+            whatsappBtn.href = `https://wa.me/522381313042?text=${encodeURIComponent(defaultMessage)}`;
+        }
+    </script>
+</body>
+</html>
